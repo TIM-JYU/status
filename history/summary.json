@@ -4,16 +4,16 @@
     "url": "https://tim.jyu.fi",
     "icon": "https://icons.duckduckgo.com/ip3/tim.jyu.fi.ico",
     "slug": "tim",
-    "status": "down",
+    "status": "up",
     "uptime": "99.78%",
-    "uptimeDay": "86.28%",
-    "uptimeWeek": "98.04%",
-    "uptimeMonth": "99.55%",
+    "uptimeDay": "85.88%",
+    "uptimeWeek": "97.98%",
+    "uptimeMonth": "99.54%",
     "uptimeYear": "99.29%",
     "time": 1028,
-    "timeDay": 4538,
-    "timeWeek": 2883,
-    "timeMonth": 1761,
+    "timeDay": 4123,
+    "timeWeek": 2745,
+    "timeMonth": 1741,
     "timeYear": 1078,
     "dailyMinutesDown": {
       "2026-03-21": 19,
@@ -27,7 +27,7 @@
       "2026-07-20": 327,
       "2026-08-08": 35,
       "2026-10-21": 35,
-      "2026-12-18": 198
+      "2026-12-18": 204
     }
   }
 ]
